@@ -9,6 +9,291 @@
 
 export const SCHEMES = [
   {
+    "scheme_id": "PM_SVANIDHI",
+    "name": "PM Street Vendor's AtmaNirbhar Nidhi",
+    "short_name": "PM SVANidhi",
+    "ministry": "Ministry of Housing and Urban Affairs",
+    "category": "Micro-credit / Livelihood",
+    "description": "Collateral-free working capital loans for street vendors in progressive tranches of ₹15,000, ₹25,000, and ₹50,000, with interest subsidy and digital transaction incentives. The lending period has been extended until March 2030.",
+    "tags": [
+      "street vendor",
+      "working capital",
+      "micro loan",
+      "urban",
+      "hawker",
+      "svanidhi"
+    ],
+    "eligibility": {
+      "age": null,
+      "income_annual": null,
+      "gender": ["M", "F", "O"],
+      "social_categories": ["SC", "ST", "OBC", "GEN", "MINORITY", "EWS", "PWD"],
+      "activities": ["street_vending", "retail", "food_services", "services"],
+      "activity_categories": ["services", "msme"],
+      "location": {
+        "states": ["all"],
+        "urban_only": true,
+        "rural_only": false
+      },
+      "occupation": ["self_employed", "vendor"],
+      "existing_business": true,
+      "disability": null,
+      "minority": null,
+      "min_project_cost": null,
+      "max_project_cost": null,
+      "custom_rules": [
+        "Must possess a Letter of Recommendation (LoR) or Certificate of Vending (CoV) from Urban Local Bodies."
+      ]
+    },
+    "financing": {
+      "type": "loan",
+      "max_amount": 50000,
+      "min_amount": 15000,
+      "interest_rate": {
+        "base": null,
+        "subsidy_rate": 7.0,
+        "effective_rate": null
+      },
+      "own_contribution_pct": 0,
+      "tenure_months": null,
+      "moratorium_months": null,
+      "collateral_required": false,
+      "subsidy_amount": null,
+      "subsidy_pct": null,
+      "subsidy_notes": "Interest subsidy of 7% per annum on timely repayment. Cashback up to ₹1,600 per year for digital transactions. UPI-linked RuPay Credit Card up to ₹30,000."
+    },
+    "documents": [
+      {
+        "id": "lor_cov",
+        "name": "Letter of Recommendation (LoR) or Certificate of Vending (CoV)",
+        "required": true,
+        "note": "Issued by Urban Local Bodies"
+      },
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card",
+        "required": true,
+        "note": "Identity verification"
+      },
+      {
+        "id": "bank_account",
+        "name": "Bank Account",
+        "required": true,
+        "note": "For loan disbursement and subsidy transfer"
+      }
+    ],
+    "channel_partners": {
+      "types": ["Banks", "Urban Local Bodies (ULBs)"],
+      "pm_suraj_integrated": false
+    },
+    "metadata": {
+      "active": true,
+      "version": "2026",
+      "official_url": "https://pmsvanidhi.mohua.gov.in",
+      "application_portal": "PM SVANidhi Portal / Mobile App",
+      "nodal_agency": "MoHUA & Department of Financial Services",
+      "helpline": null
+    }
+  },
+  {
+    "scheme_id": "STAND_UP_INDIA",
+    "name": "Stand-Up India Scheme",
+    "short_name": "Stand-Up India",
+    "ministry": "Department of Financial Services",
+    "category": "MSME / Entrepreneurship",
+    "description": "Bank loans for setting up new greenfield enterprises in manufacturing, services, trading, and agri-allied activities. Specifically targets women and SC/ST entrepreneurs. The scheme has been extended for 5 years until 31 March 2031.",
+    "tags": [
+      "women entrepreneur",
+      "SC ST",
+      "greenfield",
+      "business loan",
+      "stand up india",
+      "startup"
+    ],
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": null
+      },
+      "income_annual": null,
+      "gender": ["F"],
+      "social_categories": ["SC", "ST"],
+      "activities": ["manufacturing", "services", "trading", "agri_allied"],
+      "activity_categories": ["msme", "services", "agriculture"],
+      "location": {
+        "states": ["all"],
+        "urban_only": false,
+        "rural_only": false
+      },
+      "occupation": ["entrepreneur", "self_employed"],
+      "existing_business": false,
+      "disability": null,
+      "minority": null,
+      "min_project_cost": null,
+      "max_project_cost": null,
+      "custom_rules": [
+        "Applicant must be a woman or SC/ST entrepreneur.",
+        "Enterprise must be a first-time venture (greenfield).",
+        "For non-individual entities, the eligible category must hold at least 51% shareholding."
+      ]
+    },
+    "financing": {
+      "type": "loan",
+      "max_amount": 10000000,
+      "min_amount": 1000001,
+      "interest_rate": {
+        "base": null,
+        "subsidy_rate": null,
+        "effective_rate": null
+      },
+      "own_contribution_pct": 10,
+      "tenure_months": {
+        "min": 12,
+        "max": 84
+      },
+      "moratorium_months": 18,
+      "collateral_required": false,
+      "subsidy_amount": null,
+      "subsidy_pct": null,
+      "subsidy_notes": "Credit guarantee coverage of 85% of the loan amount with a standard guarantee fee of 0.50%. Margin support up to 15% may be arranged by combining other schemes."
+    },
+    "documents": [
+      {
+        "id": "id_proof",
+        "name": "Identity and Address Proof",
+        "required": true,
+        "note": "Aadhaar, etc."
+      },
+      {
+        "id": "category_cert",
+        "name": "SC/ST Certificate",
+        "required": false,
+        "note": "Mandatory for SC/ST applicants"
+      },
+      {
+        "id": "project_report",
+        "name": "Project Report",
+        "required": true,
+        "note": "Covering investment, equipment, revenue, and expenses"
+      },
+      {
+        "id": "business_docs",
+        "name": "Business Formation Documents",
+        "required": true,
+        "note": "Partnership deed, incorporation certificate, etc."
+      }
+    ],
+    "channel_partners": {
+      "types": ["Scheduled Commercial Banks"],
+      "pm_suraj_integrated": true
+    },
+    "metadata": {
+      "active": true,
+      "version": "2026-11",
+      "official_url": "https://www.standupmitra.in",
+      "application_portal": "Stand-Up India Portal / JanSamarth Portal",
+      "nodal_agency": "Department of Financial Services",
+      "helpline": null
+    }
+  },
+  {
+    "scheme_id": "PM_VISHWAKARMA",
+    "name": "PM Vishwakarma Scheme",
+    "short_name": "PM Vishwakarma",
+    "ministry": "Ministry of Micro, Small and Medium Enterprises",
+    "category": "Artisan / Craft",
+    "description": "End-to-end support for traditional artisans and craftspeople working in 18 identified trades, including collateral-free credit support, skill training, toolkit incentives, and digital transaction incentives.",
+    "tags": [
+      "artisan",
+      "craftsman",
+      "traditional trade",
+      "toolkit",
+      "skill training",
+      "vishwakarma"
+    ],
+    "eligibility": {
+      "age": {
+        "min": 18,
+        "max": null
+      },
+      "income_annual": null,
+      "gender": ["M", "F", "O"],
+      "social_categories": ["SC", "ST", "OBC", "GEN", "MINORITY", "EWS", "PWD"],
+      "activities": ["handicraft", "tailoring", "beauty_services", "food_services", "electronics", "manufacturing"],
+      "activity_categories": ["msme", "services"],
+      "location": {
+        "states": ["all"],
+        "urban_only": false,
+        "rural_only": false
+      },
+      "occupation": ["self_employed", "artisan", "craftsperson"],
+      "existing_business": true,
+      "disability": null,
+      "minority": null,
+      "min_project_cost": null,
+      "max_project_cost": null,
+      "custom_rules": [
+        "Must be enrolled as an artisan/craftsperson in one of the 18 notified trades.",
+        "Enrollment is done via Common Service Centres (CSC) with Aadhaar biometric authentication."
+      ]
+    },
+    "financing": {
+      "type": "loan",
+      "max_amount": 300000,
+      "min_amount": null,
+      "interest_rate": {
+        "base": 5.0,
+        "subsidy_rate": null,
+        "effective_rate": 5.0
+      },
+      "own_contribution_pct": null,
+      "tenure_months": null,
+      "moratorium_months": null,
+      "collateral_required": false,
+      "subsidy_amount": 15000,
+      "subsidy_pct": null,
+      "subsidy_notes": "Collateral-free credit support up to ₹3 lakh at a concessional interest rate of 5%. Also includes a ₹15,000 toolkit incentive (₹1,000 transferred digitally, ₹14,000 via e-vouchers)."
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar Card",
+        "required": true,
+        "note": "Biometric authentication required at CSC"
+      },
+      {
+        "id": "ration_card",
+        "name": "Ration Card",
+        "required": true,
+        "note": "For family member details"
+      },
+      {
+        "id": "bank_account",
+        "name": "Bank Account Details",
+        "required": true,
+        "note": "For benefit transfer"
+      },
+      {
+        "id": "mobile",
+        "name": "Aadhaar-linked Mobile Number",
+        "required": true,
+        "note": "For OTP verification"
+      }
+    ],
+    "channel_partners": {
+      "types": ["Common Service Centres (CSC)", "Banks"],
+      "pm_suraj_integrated": false
+    },
+    "metadata": {
+      "active": true,
+      "version": "2026-10",
+      "official_url": "https://pmvishwakarma.gov.in",
+      "application_portal": "PM Vishwakarma Portal (via CSC)",
+      "nodal_agency": "Ministry of MSME",
+      "helpline": null
+    }
+  },
+  {
     "scheme_id": "PMMY_SHISHU",
     "name": "Pradhan Mantri Mudra Yojana - Shishu",
     "short_name": "PMMY Shishu Loan",
